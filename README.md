@@ -14,6 +14,25 @@
 
 ---
 
+## 🚀 Acesse meu portfólio
+
+<p align="center">
+  <strong>Quer conhecer meu portfólio na prática?</strong><br>
+  Acesse a versão online e conheça meus projetos e competências!
+</p>
+
+<p align="center">
+  <a href="https://gabrieljdsantos.github.io/gabriel-dev-portfolio/">
+    <img src="https://img.shields.io/badge/ACESSAR%20PORTFÓLIO-Confira%20aqui-C49A5A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar portfólio">
+  </a>
+</p>
+
+<p align="center">
+  💻 Portfólio web • Acesso gratuito • Não precisa instalar
+</p>
+
+---
+
 ## 01. Sobre o projeto
 
 O **Gabriel.dev** é meu portfólio pessoal, desenvolvido como parte da minha jornada acadêmica no curso de Análise e Desenvolvimento de Sistemas (ADS).
@@ -48,7 +67,6 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 
 <p align="center">
  <img width="763" height="511" alt="projetos" src="https://github.com/user-attachments/assets/25fe673a-978b-4fff-9d2d-346f46e7dcab" />
-
 </p>
 
 ### Currículo
@@ -65,7 +83,6 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 
 <p align="center">
  <img width="766" height="562" alt="contato" src="https://github.com/user-attachments/assets/17fd12da-799c-4040-8935-1d30568bfa8a" />
-
 </p>
 
 ---
@@ -122,6 +139,7 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 Aplicação acadêmica desenvolvida em grupo para gerenciamento de produtos.
 
 **Funcionalidades:**
+
 - Cadastro de produtos.
 - Consulta de informações.
 - Alteração e exclusão de registros.
@@ -199,19 +217,38 @@ Meu objetivo é continuar aprimorando minhas habilidades, adquirir experiência 
 
 ---
 
-## 10. Contato
+## Desenvolvedor
 
-**Gabriel José dos Santos**
+**Gabriel Santos**
 
-- **E-mail:** gabriel.santos.gjs@outlook.com
-- **LinkedIn:** [Meu perfil](https://www.linkedin.com/in/gabrieljdsantos)
-- **GitHub:** [Meus repositórios](https://github.com/gabrieljdsantos)
-- **Dev.to:** [Meu perfil](https://dev.to/gabriel_jdsantos)
-- **Instagram:** [@gabriel_jdsantoss](https://www.instagram.com/gabriel_jdsantoss/)
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) e desenvolvedor em formação, com interesse em desenvolvimento web e criação de soluções práticas por meio da tecnologia.
+
+## Conecte-se comigo
+
+<p align="center">
+  <a href="https://github.com/gabrieljdsantos">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.instagram.com/gabriel_jdsantoss/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://www.linkedin.com/in/gabrieljdsantos/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://dev.to/gabriel_jdsantos">
+    <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to">
+  </a>
+  <a href="https://wa.me/5511991273616">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <strong>GABRIEL.DEV</strong><br>
-  Construindo conhecimento. Desenvolvendo soluções. Evoluindo sempre.
+  Desenvolvido por <strong>Gabriel Santos</strong>.
+</p>
+
+<p align="center">
+  Projeto desenvolvido para aprendizado e aplicação prática de tecnologias de desenvolvimento web.
 </p>
