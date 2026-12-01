@@ -155,14 +155,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
             botao.setAttribute("aria-pressed", "true");
 
+            const menuFiltros = document.querySelector(".filtro-menu");
+            if (menuFiltros) menuFiltros.open = false;
+
             projetos.forEach((projeto) => {
 
                 const categoriaProjeto =
                     projeto.dataset.categoria;
 
-                const deveMostrar =
-                    categoriaSelecionada === "todos" ||
-                    categoriaProjeto === categoriaSelecionada;
+                const deveMostrar = categoriaSelecionada === "destaques"
+                    ? projeto.dataset.destaque === "true"
+                    : categoriaProjeto === categoriaSelecionada && projeto.dataset.destaque !== "true";
 
                 projeto.hidden = !deveMostrar;
 
@@ -172,6 +175,39 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
+
+
+    // =====================================
+    // 6. APRESENTAÇÃO INTERATIVA DO PERFIL
+    // =====================================
+    const abrirPerfil = document.getElementById("abrir-perfil");
+    const perfilModal = document.getElementById("perfil-modal");
+    const fecharPerfil = perfilModal?.querySelector(".perfil-fechar");
+
+    function mostrarPerfil() {
+        if (!perfilModal) return;
+        perfilModal.hidden = false;
+        document.body.classList.add("perfil-aberto");
+        fecharPerfil?.focus();
+    }
+
+    function ocultarPerfil() {
+        if (!perfilModal) return;
+        perfilModal.hidden = true;
+        document.body.classList.remove("perfil-aberto");
+        abrirPerfil?.focus();
+    }
+
+    abrirPerfil?.addEventListener("click", mostrarPerfil);
+    fecharPerfil?.addEventListener("click", ocultarPerfil);
+    perfilModal?.addEventListener("click", (evento) => {
+        if (evento.target === perfilModal) ocultarPerfil();
+    });
+    document.addEventListener("keydown", (evento) => {
+        if (evento.key === "Escape" && perfilModal && !perfilModal.hidden) {
+            ocultarPerfil();
+        }
+    });
 
     // =====================================
     // 4. ANO AUTOMÁTICO NO RODAPÉ
