@@ -20,7 +20,7 @@ O **Gabriel.dev** é meu portfólio pessoal, desenvolvido como parte da minha jo
 
 O projeto tem como objetivo apresentar minha trajetória, competências, conhecimentos técnicos e projetos desenvolvidos durante meu processo de aprendizado na área de tecnologia.
 
-A interface foi desenvolvida com HTML5 e CSS3, seguindo uma proposta visual moderna, minimalista e responsiva.
+A interface foi desenvolvida com HTML5, CSS3 e JavaScript, com identidade visual escura, detalhes em azul-lavanda e layout responsivo. O TANTAN é apresentado como projeto autoral principal.
 
 ---
 
@@ -75,6 +75,7 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111">
 </p>
 
 **Ferramentas de desenvolvimento:**
@@ -91,7 +92,7 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 | Área | Conhecimentos |
 |---|---|
 | Desenvolvimento Web | HTML5 e CSS3 |
-| Programação | Linguagem C e Python |
+| Programação | Linguagem C e fundamentos de Python |
 | Banco de Dados | Fundamentos de SQL |
 | Versionamento | Git e GitHub |
 | Layout | Flexbox e CSS Grid |
@@ -117,7 +118,16 @@ Apresentação das tecnologias e habilidades desenvolvidas durante minha formaç
 
 ## 06. Projetos desenvolvidos
 
-### 1. Sistema de Controle de Estoque — C
+### 1. TANTAN — Gestão financeira para motoristas
+
+Aplicação web autoral para apoiar motoristas de aplicativo no planejamento de metas financeiras, acompanhamento de resultados e organização da rotina de trabalho.
+
+**Tecnologias:** HTML5, CSS3, JavaScript e LocalStorage.
+
+**Repositório:** [github.com/gabrieljdsantos/TANTAN](https://github.com/gabrieljdsantos/TANTAN)
+
+
+### 2. Sistema de Controle de Estoque — C
 
 Aplicação acadêmica desenvolvida em grupo para gerenciamento de produtos.
 
@@ -130,19 +140,19 @@ Aplicação acadêmica desenvolvida em grupo para gerenciamento de produtos.
 
 **Tecnologia:** Linguagem C.
 
-### 2. Sistema de Notas do Aluno — Python
+### 3. Sistema de Notas do Aluno — Python
 
 Aplicação desenvolvida para receber duas notas, calcular a média final e informar a situação do aluno.
 
 **Tecnologia:** Python.
 
-### 3. Currículo Online — Jane Doe
+### 4. Currículo Online — Jane Doe
 
 Projeto acadêmico para aplicação dos conceitos de estruturação e estilização de páginas web.
 
 **Tecnologias:** HTML5, CSS3, Google Fonts e Font Awesome.
 
-### 4. Portfólio Pessoal — Gabriel.dev
+### 5. Portfólio Pessoal — Gabriel.dev
 
 Projeto desenvolvido para apresentar minha trajetória, competências e projetos na área de tecnologia.
 
@@ -153,7 +163,7 @@ Projeto desenvolvido para apresentar minha trajetória, competências e projetos
 ## 07. Estrutura do projeto
 
 ```text
-pratica-html-css/
+gabriel-dev-portfolio/
 │
 ├── index.html
 ├── curriculo.html

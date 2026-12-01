@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Gabriel José dos Santos — estudante de ADS e desenvolvedor em formação. Conheça o TANTAN e outros projetos.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Gabriel Santos | Desenvolvedor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="logo">GABRIEL<span> / DEV</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#inicio" class="ativo">Início</a><a href="contato.html">Contato</a><a href="curriculo.html">Currículo</a><a href="blog.html">Blog</a><a href="fotos.html">Galeria</a>
+      </nav>
+      <button class="tema-toggle" type="button" aria-label="Ativar tema claro"><i class="fa-solid fa-moon"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-texto">
+        <span class="etiqueta"><span class="ponto"></span> ESTUDANTE DE TECNOLOGIA</span>
+        <p class="saudacao">Olá, mundo! Eu sou</p>
+        <h1>Gabriel José<br>dos Santos<span>.</span></h1>
+        <h2>Desenvolvedor em formação.</h2>
+        <p class="hero-descricao">Estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, programação, criação de soluções tecnológicas e inteligência artificial, incluindo engenharia de prompts.</p>
+        <div class="hero-botoes">
+          <a href="#projetos" class="botao botao-principal">Explorar projetos <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="curriculo.html" class="botao botao-secundario botao-neon">Meu currículo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <div class="redes-sociais">
+          <a href="https://github.com/gabrieljdsantos" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/gabrieljdsantos/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://dev.to/gabrieljdsantos" target="_blank" rel="noopener noreferrer" aria-label="Dev.to"><i class="fa-brands fa-dev"></i></a>
+          <a href="mailto:gabriel.santos.gjs@outlook.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <button class="hero-imagem" id="abrir-perfil" type="button" aria-haspopup="dialog" aria-controls="perfil-modal">
+        <span class="imagem-moldura"><img src="imagens/foto-perfil.jpeg" alt="Foto de Gabriel José dos Santos"></span>
+        <span class="imagem-legenda"><i class="fa-solid fa-user"></i> Quem sou eu? Clique para me conhecer.</span>
+      </button>
+    </section>
+
+    <div class="perfil-modal" id="perfil-modal" role="dialog" aria-modal="true" aria-labelledby="perfil-titulo" hidden>
+      <button class="perfil-fechar" type="button" aria-label="Fechar apresentação">&times;</button>
+      <div class="perfil-modal-conteudo">
+        <div class="perfil-foto-ampliada">
+          <img src="imagens/foto-perfil.jpeg" alt="Gabriel José dos Santos">
+        </div>
+        <div class="perfil-info">
+          <p class="perfil-kicker">TECNOLOGIA • DESENVOLVIMENTO • EVOLUÇÃO</p>
+          <h2 id="perfil-titulo">Gabriel José dos Santos</h2>
+          <p class="perfil-descricao">Estudante de Análise e Desenvolvimento de Sistemas, com experiência em liderança e operações e foco em desenvolvimento de soluções tecnológicas.</p>
+          <div class="perfil-grupo">
+            <h3><i class="fa-solid fa-code"></i> Hard skills</h3>
+            <div class="perfil-tags">
+              <span>HTML5</span><span>CSS</span><span>Java</span><span>SQL</span>
+              <span>Excel</span><span>Git</span><span>GitHub</span><span>VS Code</span>
+            </div>
+          </div>
+          <div class="perfil-grupo">
+            <h3><i class="fa-solid fa-users"></i> Soft skills</h3>
+            <div class="perfil-tags">
+              <span>Gestão de pessoas</span><span>Liderança de equipe</span>
+              <span>Gestão operacional</span><span>Comunicação</span>
+              <span>Treinamento e desenvolvimento</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="secao container" id="sobre">
+      <div class="titulo-secao"><h2>Sobre mim</h2></div>
+      <div class="sobre-conteudo">
+        <p>Sou Gabriel José dos Santos, estudante de Análise e Desenvolvimento de Sistemas, concluindo o segundo semestre e me preparando para iniciar uma nova etapa acadêmica em 2027.</p>
+        <p>Tenho experiência profissional em gestão de pessoas, liderança de equipes, treinamento e desenvolvimento de colaboradores, com atuação como supervisor de operações. Atualmente, direciono minha trajetória para a tecnologia, com interesse em programação, desenvolvimento web, banco de dados, desenvolvimento de software e inteligência artificial.</p>
+      </div>
+    </section>
+
+    <section class="secao container" id="habilidades">
+      <div class="titulo-secao">
+        <h2>Tecnologias e ferramentas</h2>
+        <p>Ferramentas e conhecimentos técnicos utilizados nos estudos e projetos.</p>
+      </div>
+      <div class="habilidades-grid tecnologias-grid">
+        <div class="habilidade"><i class="fa-solid fa-table"></i><span>Excel intermediário</span></div>
+        <div class="habilidade"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+        <div class="habilidade"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+        <div class="habilidade"><i class="fa-brands fa-java"></i><span>Java</span></div>
+        <div class="habilidade"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+        <div class="habilidade"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+        <div class="habilidade"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+        <div class="habilidade"><i class="fa-solid fa-code"></i><span>VS Code</span></div>
+      </div>
+    </section>
+
+    <section class="secao container" id="projetos">
+      <div class="titulo-secao"><h2>Projetos em destaque</h2><p>Ideias, desafios e experiências transformados em aplicações.</p></div>
+      <div class="filtros-projetos">
+        <button class="filtro ativo" data-filtro="destaques" aria-pressed="true">Destaques</button>
+        <details class="filtro-menu"><summary aria-label="Ver outros projetos"><i class="fa-solid fa-ellipsis"></i></summary>
+          <div class="filtro-opcoes">
+            <button class="filtro" data-filtro="python" aria-pressed="false">Python</button>
+            <button class="filtro" data-filtro="web" aria-pressed="false">Desenvolvimento web</button>
+            <button class="filtro" data-filtro="c" aria-pressed="false">Linguagem C</button>
+          </div>
+        </details>
+      </div>
+      <div class="projetos-grid">
+        <article class="card-projeto projeto-destaque" data-categoria="web" data-destaque="true">
+          <div class="projeto-topline"><span class="projeto-numero">PROJETO AUTORAL</span><span class="status-projeto">Em evolução</span></div>
+          <h3>TANTAN — Gestão financeira para motoristas</h3>
+          <p>Aplicação web criada para ajudar motoristas de aplicativo a planejar metas financeiras, acompanhar resultados e organizar o dia a dia de trabalho. Reúne objetivos, planejamento de dias ativos, registros e acompanhamento da evolução financeira.</p>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/TANTAN" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repositório no GitHub</a></div>
+        </article>
+        <article class="card-projeto projeto-destaque" data-categoria="web" data-destaque="true">
+          <div class="projeto-topline"><span class="projeto-numero">PROJETO COLABORATIVO</span><span class="status-projeto">Aplicação web</span></div>
+          <h3>ChatJCG — Chat com inteligência artificial</h3>
+          <p>Chat desenvolvido em equipe para experimentar uma interface conversacional com inteligência artificial, permitindo interação por mensagens e armazenamento online das informações.</p>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Armazenamento online</span></div>
+          <div class="projeto-acoes"><a class="link-projeto" href="https://github.com/crysnanth/chat-ia" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repositório no GitHub</a></div>
+        </article>
+        <article class="card-projeto" data-categoria="c" hidden><div class="projeto-icone"><i class="fa-solid fa-boxes-stacked"></i></div><span class="projeto-numero">PROJETO ACADÊMICO</span><h3>Sistema de Controle de Estoque</h3><p>Sistema em linguagem C para cadastro, consulta, alteração, exclusão e organização de produtos, com verificação de quantidade disponível e situação do estoque.</p><div class="tags"><span>C</span><span>Struct</span><span>Arquivos</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/Sistema-de-estoque-em-C" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ver código</a></div></article>
+        <article class="card-projeto" data-categoria="web" hidden><div class="projeto-icone"><i class="fa-solid fa-heart-pulse"></i></div><span class="projeto-numero">PROJETO EM DESENVOLVIMENTO</span><h3>Clínica Saúde Plus</h3><p>Projeto web para apresentação de uma clínica e organização do agendamento de consultas, com formulário para informações do paciente, especialidade, médico, data e horário.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/clinica-saude-plus" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ver código</a></div></article>
+        <article class="card-projeto" data-categoria="python" hidden><div class="projeto-icone"><i class="fa-solid fa-calculator"></i></div><span class="projeto-numero">EXERCÍCIO DE PROGRAMAÇÃO</span><h3>Calculadora de Média</h3><p>Programa em Python para calcular a média de notas e praticar fundamentos da lógica de programação.</p><div class="tags"><span>Python</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/calculo_media_python" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ver código</a></div></article>
+        <article class="card-projeto" data-categoria="web" hidden><div class="projeto-icone"><i class="fa-solid fa-file-lines"></i></div><span class="projeto-numero">PROJETO ACADÊMICO</span><h3>Currículo Jane Doe</h3><p>Página de currículo desenvolvida com estrutura HTML, estilização CSS e interações em JavaScript.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/Curr-culo-Jane-Doe" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ver código</a></div></article>
+        <article class="card-projeto" data-categoria="web" hidden><div class="projeto-icone"><i class="fa-solid fa-globe"></i></div><span class="projeto-numero">PROJETO AUTORAL</span><h3>Portfólio pessoal</h3><p>Site para apresentar minha trajetória, competências, experiências e projetos de tecnologia.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/gabriel-dev-portfolio" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ver código</a></div></article>
+      </div>
+    </section>
+
+    <section class="secao container" id="trajetoria">
+      <div class="titulo-secao"><h2>Minha jornada na tecnologia</h2><p>Uma trajetória construída com estudo, prática e projetos.</p></div>
+      <div class="linha-tempo">
+        <article class="item-tempo"><span class="tempo-data">07/2026</span><h3>Primeiros projetos acadêmicos</h3><p>Desenvolvimento da Calculadora de Média em Python, do Sistema de Estoque em C e da Clínica Saúde Plus.</p><div class="tags"><span>Python</span><span>C</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/calculo_media_python" target="_blank" rel="noopener noreferrer">Calculadora Python</a><a class="link-projeto" href="https://github.com/gabrieljdsantos/Sistema-de-estoque-em-C" target="_blank" rel="noopener noreferrer">Estoque em C</a><a class="link-projeto" href="https://github.com/gabrieljdsantos/clinica-saude-plus" target="_blank" rel="noopener noreferrer">Saúde Plus</a></div></article>
+        <article class="item-tempo"><span class="tempo-data">08/2026</span><h3>Novas experiências com aplicações web e IA</h3><p>Desenvolvimento do Currículo Jane Doe com HTML5, CSS3 e JavaScript e participação no projeto colaborativo ChatJCG.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Inteligência artificial</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/Curr-culo-Jane-Doe" target="_blank" rel="noopener noreferrer">Currículo Jane Doe</a><a class="link-projeto" href="https://github.com/crysnanth/chat-ia" target="_blank" rel="noopener noreferrer">ChatJCG</a></div></article>
+        <article class="item-tempo"><span class="tempo-data">11/2026</span><h3>TANTAN</h3><p>Criação de uma aplicação de organização financeira e planejamento de metas para motoristas.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+        <article class="item-tempo"><span class="tempo-data">12/2026</span><h3>Atualização do portfólio pessoal</h3><p>Reorganização da apresentação profissional, projetos e experiências acadêmicas.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><div class="projeto-acoes"><a class="link-projeto" href="https://github.com/gabrieljdsantos/TANTAN" target="_blank" rel="noopener noreferrer">Repositório TANTAN</a><a class="link-projeto" href="https://github.com/gabrieljdsantos/gabriel-dev-portfolio" target="_blank" rel="noopener noreferrer">Repositório do portfólio</a></div></article>
+      </div>
+    </section>
+
+    <section class="cta container"><span class="subtitulo">PRÓXIMO PASSO</span><h2>Vamos criar algo que faça a diferença?</h2><p>Estou aberto a oportunidades, colaborações e novos desafios na área de tecnologia.</p><a href="contato.html" class="botao botao-principal">Fale comigo <i class="fa-solid fa-arrow-right"></i></a></section>
+  </main>
+  <footer class="rodape"><p>© 2026 Gabriel José dos Santos. Todos os direitos reservados.</p><p>Desenvolvido com HTML5, CSS3 e JavaScript.</p></footer>
+</body>
+</html>

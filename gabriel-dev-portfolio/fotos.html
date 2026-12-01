@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galeria | Gabriel Santos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =====================================
+         NAVEGAÇÃO
+    ====================================== -->
+
+    <header class="topo">
+
+        <div class="container topo-conteudo">
+
+            <a href="index.html" class="logo">
+                Gabriel<span>.dev</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="menu">
+
+                <a href="index.html">Início</a>
+                <a href="curriculo.html">Currículo</a>
+                <a href="blog.html">Blog</a>
+                <a href="fotos.html" class="ativo">Galeria</a>
+                <a href="contato.html">Contato</a>
+
+            </nav>
+
+            <button
+                class="tema-toggle"
+                type="button"
+                aria-label="Ativar tema claro"
+            >
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main class="container pagina-interna">
+
+        <!-- =====================================
+             CABEÇALHO DA GALERIA
+        ====================================== -->
+
+        <section class="cabecalho-pagina">
+
+            <span class="subtitulo">
+                MOMENTOS E INSPIRAÇÕES
+            </span>
+
+            <h1>Galeria de fotos</h1>
+
+            <p>
+                Um espaço visual para compartilhar imagens e referências.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             GALERIA DE IMAGENS
+        ====================================== -->
+
+        <section class="secao">
+
+            <div class="galeria">
+                <figure class="foto-card"><img src="imagens/tantan-inicio.webp" alt="Tela inicial do TANTAN" loading="lazy"><figcaption>TANTAN — Tela inicial</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/tantan-painel.webp" alt="Painel de metas e progresso do TANTAN" loading="lazy"><figcaption>TANTAN — Painel financeiro</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/tantan-despesas.webp" alt="Registro de despesas do TANTAN" loading="lazy"><figcaption>TANTAN — Controle de despesas</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/tantan-deposito.webp" alt="Registro de depósito no TANTAN" loading="lazy"><figcaption>TANTAN — Registro de depósitos</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/tantan-calendario.webp" alt="Calendário de dias ativos e folgas do TANTAN" loading="lazy"><figcaption>TANTAN — Planejamento do calendário</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/tantan-personalizacao.webp" alt="Personalização de objetivo no TANTAN" loading="lazy"><figcaption>TANTAN — Personalização de objetivos</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/chatjcg-conversa.webp" alt="Conversa com o assistente ChatJCG" loading="lazy"><figcaption>ChatJCG — Conversa com IA</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/chatjcg-confirmacao.webp" alt="Confirmação para excluir conversa no ChatJCG" loading="lazy"><figcaption>ChatJCG — Confirmação de exclusão</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/calculadora-media-codigo.webp" alt="Código da Calculadora de Média em Python" loading="lazy"><figcaption>Calculadora de Média — Código em Python</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/estoque-menu.png" alt="Menu principal do sistema de estoque em C" loading="lazy"><figcaption>Sistema de Estoque — Menu principal</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/estoque-cadastro.webp" alt="Cadastro de produtos no sistema de estoque" loading="lazy"><figcaption>Sistema de Estoque — Cadastro de produtos</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/estoque-consulta.webp" alt="Consulta de estoque" loading="lazy"><figcaption>Sistema de Estoque — Consulta e situação</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/saude-plus-inicio.png" alt="Página inicial da Clínica Saúde Plus" loading="lazy"><figcaption>Clínica Saúde Plus — Página inicial</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/saude-plus-agendamento.webp" alt="Formulário de agendamento da Clínica Saúde Plus" loading="lazy"><figcaption>Clínica Saúde Plus — Agendamento</figcaption></figure>
+                <figure class="foto-card"><img src="imagens/jane-doe-curriculo.webp" alt="Página do Currículo Jane Doe" loading="lazy"><figcaption>Currículo Jane Doe — Página completa</figcaption></figure>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+
+    <footer class="rodape">
+
+        <p>
+            © 2026 Gabriel José dos Santos. Todos os direitos reservados.
+        </p>
+
+        <p>
+            Desenvolvido com HTML5, CSS3 e JavaScript.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
